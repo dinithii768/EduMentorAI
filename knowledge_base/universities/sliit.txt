@@ -1,0 +1,131 @@
+SLIIT - SRI LANKA INSTITUTE OF INFORMATION TECHNOLOGY
+======================================================
+
+OVERVIEW
+---------
+SLIIT is Sri Lanka's largest private degree-awarding institute for IT and engineering,
+established in 2001. Accredited by the University Grants Commission (UGC) of Sri Lanka.
+Multiple campuses: Malabe (main), Colombo, Kandy, Matara.
+
+PROGRAMS OFFERED
+-----------------
+Undergraduate:
+1. BSc (Hons) in Information Technology
+2. BSc (Hons) in Computer Science
+3. BSc (Hons) in Software Engineering
+4. BSc (Hons) in Information Systems
+5. BSc (Hons) in Cyber Security
+6. BSc (Hons) in Data Science
+7. BEng (Hons) in Electrical & Electronic Engineering
+8. BEng (Hons) in Mechanical Engineering
+9. Bachelor of Business Management (Hons)
+
+Postgraduate:
+1. MSc in Information Technology
+2. MSc in Data Science
+3. MSc in Cyber Security
+4. MBA in IT Management
+5. PhD Programs
+
+ADMISSION REQUIREMENTS
+-----------------------
+For IT/CS Programs (Local A/L students):
+- 3 passes at A/L in any stream
+- Combined Mathematics preferred but not mandatory
+- English proficiency required
+- Minimum age: 18 years
+
+For English Medium Entry:
+- London A/L or equivalent accepted
+- IELTS 5.5 or equivalent for international students
+
+FEES STRUCTURE (2024)
+----------------------
+BSc (Hons) Information Technology:
+- Year 1: LKR 350,000-400,000
+- Year 2: LKR 350,000-400,000
+- Year 3: LKR 350,000-400,000
+- Year 4: LKR 350,000-400,000
+- Total: Approximately LKR 1,400,000-1,600,000
+
+Payment Options:
+- Semester-wise payment
+- Bank loans available (Bank of Ceylon, People's Bank, Commercial Bank)
+- Payment plans available
+
+SCHOLARSHIPS AT SLIIT
+----------------------
+1. Merit Scholarship: Top A/L scorers get 25-100% fee waiver
+2. Sports Scholarship: National-level athletes
+3. SLIIT Excellence Award: Top performing students
+4. Financial Need Scholarship: Low-income families
+5. Alumni Scholarship: Children of SLIIT alumni
+
+CURRICULUM HIGHLIGHTS
+----------------------
+Software Engineering Program:
+
+Year 1:
+- Programming Fundamentals (Python, Java)
+- Web Technologies (HTML, CSS, JavaScript)
+- Database Management
+- Mathematics for Computing
+- Professional Communication
+
+Year 2:
+- Advanced Java Programming
+- React/Angular Frontend Development
+- Node.js/Spring Boot Backend
+- Mobile Development (Flutter/React Native)
+- Software Testing & QA
+- Agile & Scrum Methodology
+
+Year 3:
+- Cloud Computing (AWS/Azure/GCP)
+- DevOps & CI/CD
+- Machine Learning Introduction
+- Cybersecurity Fundamentals
+- Industrial Placement (6 months)
+- Research Methods
+
+Year 4:
+- Final Year Research Project
+- Advanced Topics (AI, Blockchain, IoT)
+- Entrepreneurship & Innovation
+- Professional Ethics & Leadership
+
+INDUSTRY CONNECTIONS
+---------------------
+SLIIT has partnerships with:
+- Microsoft (Microsoft Learn Student Ambassador)
+- AWS Academy
+- Oracle Academy
+- Cisco Networking Academy
+- Google for Education
+- IBM Academic Initiative
+- SAP University Alliance
+
+These partnerships provide:
+- Free software licenses
+- Cloud credits
+- Professional certifications preparation
+- Internship opportunities
+
+CAREER PLACEMENT
+-----------------
+SLIIT Career Guidance Unit:
+- Active industry connections
+- Campus recruitment drives
+- Career fair (twice yearly)
+- CV writing workshops
+- Mock interview sessions
+
+Graduate employment rate: ~85% within 6 months
+Starting salaries: LKR 60,000-120,000/month
+
+CONTACT
+--------
+Main Campus: New Kandy Road, Malabe, Colombo 10115
+Admissions Hotline: +94 11 7544801
+Email: admissions@sliit.lk
+Website: www.sliit.lk

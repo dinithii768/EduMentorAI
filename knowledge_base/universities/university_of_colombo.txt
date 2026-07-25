@@ -1,0 +1,156 @@
+UNIVERSITY OF COLOMBO - COMPLETE GUIDE
+=======================================
+
+OVERVIEW
+--------
+The University of Colombo is the oldest and most prestigious university in Sri Lanka,
+established in 1921. Located in the heart of Colombo, it offers a wide range of
+undergraduate and postgraduate programs across multiple faculties.
+
+FACULTIES AND DEPARTMENTS
+--------------------------
+1. Faculty of Arts
+   - Department of Economics
+   - Department of History
+   - Department of Sinhala
+   - Department of Tamil
+   - Department of English
+
+2. Faculty of Science
+   - Department of Computer Science
+   - Department of Mathematics
+   - Department of Physics
+   - Department of Chemistry
+   - Department of Statistics
+
+3. Faculty of Management & Finance
+   - Department of Business Administration
+   - Department of Accounting
+   - Department of Finance
+   - Department of Marketing
+   - Department of Human Resource Management
+
+4. Faculty of Medicine
+   - MBBS Program
+   - Biomedical Science
+   - Allied Health Sciences
+
+5. Faculty of Law
+   - LLB Program
+   - Post-Graduate Institute of Medicine
+
+6. Faculty of Education
+   - Teacher Education Programs
+   - Educational Management
+
+COMPUTER SCIENCE PROGRAM - DETAILED
+-------------------------------------
+Degree: Bachelor of Science (Special) in Computer Science
+Duration: 4 years (Special Degree) / 3 years (General Degree)
+Medium of Instruction: English
+
+Year 1 Subjects:
+- Programming Fundamentals (Java/Python)
+- Mathematics for Computing
+- Data Structures and Algorithms
+- Digital Logic and Computer Organization
+- Discrete Mathematics
+- Communication Skills
+
+Year 2 Subjects:
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering Principles
+- Web Technologies
+
+Year 3 Subjects:
+- Artificial Intelligence
+- Machine Learning Fundamentals
+- Distributed Systems
+- Mobile Application Development
+- Information Security
+- Research Methodology
+
+Year 4 Subjects:
+- Advanced Machine Learning
+- Cloud Computing
+- Research Project (Thesis)
+- Entrepreneurship in IT
+- Professional Ethics
+
+ADMISSION REQUIREMENTS
+-----------------------
+A/L Requirements:
+- Combined Mathematics: Minimum C pass
+- Physics or Chemistry or Biology: Minimum C pass
+- Any third subject: Minimum S pass
+- Minimum Z-score: Varies by year (typically 1.2-1.8 for CS)
+- English proficiency required
+
+GPA Requirements for Special Degree:
+- Must maintain minimum 2.5 GPA in first two years
+- Minimum 60% average to qualify for special degree
+
+FEES AND COSTS
+--------------
+Government University (Free Education):
+- Tuition: Free for government-admitted students
+- Registration Fee: LKR 5,000 per year
+- Library Fee: LKR 2,000 per year
+- Laboratory Fee: LKR 3,000 per year
+- Estimated Total Annual Fees: LKR 10,000-15,000
+
+Living Expenses (Monthly):
+- Hostel: LKR 3,000-5,000 (limited availability)
+- Private accommodation: LKR 15,000-25,000
+- Food: LKR 15,000-20,000
+- Transport: LKR 5,000-8,000
+- Books and materials: LKR 3,000-5,000
+
+CAREER OUTCOMES
+----------------
+Computer Science graduates from University of Colombo typically pursue:
+- Software Developer at local IT companies (Starting: LKR 60,000-100,000/month)
+- Software Developer at international companies (Starting: USD 800-1500/month)
+- Data Analyst roles
+- System Administrator
+- IT Consultant
+- Further studies (MSc, PhD) locally or abroad
+
+TOP EMPLOYERS
+--------------
+- WSO2
+- IFS
+- Virtusa
+- Calcey Technologies
+-99x Technology
+- Sysco LABS
+- CodeGen International
+
+CONTACT INFORMATION
+--------------------
+Address: College House, 94, Cumaratunga Munidasa Mawatha, Colombo 03
+Phone: +94 11 2591111
+Email: info@cmb.ac.lk
+Website: www.cmb.ac.lk
+Admissions Office: admissions@cmb.ac.lk
+
+STUDENT LIFE
+-------------
+- Active Student Union
+- 50+ student clubs and societies
+- IEEE Student Branch
+- Computer Science Student Association
+- Annual tech festival: ColomboCon
+- Sports facilities: Cricket, Football, Basketball, Badminton
+- Library: Open 8am-8pm weekdays
+
+RESEARCH OPPORTUNITIES
+-----------------------
+- Machine Learning Research Lab
+- Cybersecurity Research Center
+- Data Science Hub
+- Collaborative research with international universities
+- Annual undergraduate research symposium

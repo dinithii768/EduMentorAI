@@ -1,0 +1,118 @@
+DATA SCIENTIST CAREER IN SRI LANKA
+====================================
+
+ROLE OVERVIEW
+--------------
+Data Scientists analyze complex datasets to extract actionable insights, build
+predictive models, and help organizations make data-driven decisions. It is
+consistently ranked among the top 3 jobs globally by LinkedIn and Glassdoor.
+
+KEY RESPONSIBILITIES
+---------------------
+- Collect, clean, and process large datasets
+- Develop and test machine learning models
+- Create data visualizations and dashboards
+- Communicate findings to non-technical stakeholders
+- Design experiments (A/B testing)
+- Build automated data pipelines
+- Monitor model performance in production
+
+REQUIRED SKILLS
+----------------
+Technical (Must-have):
+- Python: NumPy, Pandas, Scikit-learn, TensorFlow/PyTorch
+- SQL: Complex queries, window functions, optimization
+- Statistics: Hypothesis testing, regression, distributions
+- Machine Learning: Classification, regression, clustering, NLP
+- Data Visualization: Matplotlib, Seaborn, Tableau, Power BI
+- Version Control: Git, GitHub
+
+Technical (Nice-to-have):
+- Cloud platforms: AWS, GCP, Azure data services
+- Big Data: Spark, Hadoop, Hive
+- Containerization: Docker
+- Workflow orchestration: Airflow
+- Deep Learning: TensorFlow, PyTorch
+
+Soft Skills:
+- Data storytelling (communicate insights clearly)
+- Business acumen (understand what matters to the organization)
+- Problem formulation (translate business problem to data problem)
+- Curiosity and analytical thinking
+- Collaboration with engineers and business teams
+
+SALARY IN SRI LANKA (2024)
+----------------------------
+Entry Level (0-1 year): LKR 80,000-130,000/month
+Junior DS (1-3 years): LKR 130,000-250,000/month
+Mid-level (3-6 years): LKR 250,000-500,000/month
+Senior (6+ years): LKR 500,000-900,000/month
+Head of Data/Director: LKR 900,000-2,000,000/month
+Remote (US companies): USD 3,000-15,000/month
+
+PORTFOLIO PROJECTS
+-------------------
+Essential projects to showcase:
+1. End-to-end ML project with deployment
+2. SQL analysis on a real dataset
+3. NLP project (sentiment analysis, text classification)
+4. Time series forecasting
+5. A/B test analysis
+6. Dashboard with Tableau or Power BI
+
+INTERVIEW PREPARATION
+----------------------
+SQL Tests:
+- Practice on LeetCode SQL problems
+- Mode Analytics SQL tutorial (free)
+- HackerRank SQL challenges
+
+Statistics Questions:
+- Explain p-value and statistical significance
+- When to use which statistical test
+- How to handle class imbalance
+- Bias-variance tradeoff
+
+ML Questions:
+- Explain gradient descent
+- Difference between L1 and L2 regularization
+- How to evaluate a model (beyond accuracy)
+- Feature selection methods
+- Handling missing data strategies
+
+Case Studies:
+- Practice business case studies
+- "How would you measure success of feature X?"
+- "How would you build a churn prediction model?"
+- "Explain your approach to this dataset"
+
+CAREER PROGRESSION
+-------------------
+Year 0-1: Data/Business Analyst (stepping stone)
+Year 1-3: Junior Data Scientist
+Year 3-6: Data Scientist
+Year 6-10: Senior Data Scientist
+Year 8+: Lead Data Scientist or Manager
+Year 10+: Director of Data Science, Chief Data Officer
+
+NETWORKING IN SRI LANKA
+------------------------
+Communities:
+- Sri Lanka Data Science Community (Facebook group)
+- Colombo Python Users Group
+- AWS User Group Sri Lanka
+- IEEE Sri Lanka Section events
+
+Events:
+- SLIIT Data Science Symposium
+- University research conferences
+- Google DevFest Sri Lanka
+- Dialog Axiata tech events
+
+ONLINE PRESENCE
+----------------
+- Kaggle profile with competition history
+- GitHub with data science projects
+- LinkedIn with skills and projects highlighted
+- Medium blog about data science learnings
+- Tableau Public profile with visualizations

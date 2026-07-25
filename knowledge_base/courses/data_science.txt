@@ -1,0 +1,140 @@
+DATA SCIENCE EDUCATION IN SRI LANKA - COMPLETE GUIDE
+====================================================
+
+OVERVIEW
+---------
+Data Science combines statistics, programming, and domain knowledge to extract
+insights from data. It is one of the highest-paying fields globally and Sri Lanka
+is rapidly developing data science talent for both local and international markets.
+
+DEGREE PROGRAMS IN SRI LANKA
+-------------------------------
+University of Colombo:
+- BSc (Hons) Statistics (includes data science modules)
+- MSc in Data Science (postgraduate)
+
+University of Moratuwa:
+- BSc in Data Science and Engineering (new program)
+- MSc in Data Science
+
+SLIIT:
+- BSc (Hons) Data Science (4 years)
+- Available in Malabe campus
+
+NSBM:
+- BSc (Hons) Data Science & Analytics
+- Partnership with Plymouth University
+
+CORE CURRICULUM FOR DATA SCIENCE
+----------------------------------
+Mathematics & Statistics:
+- Probability Theory
+- Statistical Inference
+- Linear Algebra
+- Calculus and Optimization
+- Time Series Analysis
+- Bayesian Statistics
+
+Programming:
+- Python (Primary language)
+- R (Statistical computing)
+- SQL (Essential for all data roles)
+- Scala (for big data, advanced)
+
+Data Engineering:
+- Data collection and cleaning
+- ETL processes
+- Database design
+- Big data tools (Hadoop, Spark)
+- Data pipeline construction
+
+Machine Learning:
+- Supervised learning algorithms
+- Unsupervised learning
+- Model evaluation and selection
+- Feature engineering
+- Neural networks and deep learning
+
+Data Visualization:
+- Matplotlib and Seaborn (Python)
+- Tableau (industry standard)
+- Power BI (Microsoft)
+- Plotly and Dash
+
+Domain Knowledge:
+- Business analytics
+- Healthcare analytics
+- Financial analytics
+- Marketing analytics
+
+SKILLS ROADMAP
+---------------
+Month 1-2: Python + Statistics basics
+Month 3-4: Pandas, NumPy, data cleaning
+Month 5-6: Machine learning with scikit-learn
+Month 7-8: SQL and database querying
+Month 9-10: Visualization (Tableau or Power BI)
+Month 11-12: First portfolio project complete
+
+CAREER PATHS
+-------------
+Data Analyst (Entry level):
+- Focuses on reporting and dashboards
+- Tools: SQL, Excel, Tableau, Power BI
+- Salary: LKR 70,000-120,000/month
+
+Data Scientist (Mid level):
+- Builds predictive models
+- Tools: Python, ML libraries, cloud platforms
+- Salary: LKR 120,000-300,000/month
+
+Senior Data Scientist:
+- Leads data science projects
+- Salary: LKR 300,000-600,000/month
+
+Data Engineer:
+- Builds data pipelines
+- Tools: Spark, Airflow, Kafka, cloud data warehouses
+- Salary: LKR 150,000-400,000/month
+
+LOCAL COMPANIES HIRING DATA SCIENTISTS
+----------------------------------------
+- Dialog Axiata (telecom analytics)
+- Commercial Bank (financial analytics)
+- MAS Holdings (retail/fashion analytics)
+- John Keells Holdings (conglomerate analytics)
+- PickMe (ride-hailing analytics)
+- Virtusa (consulting)
+- WSO2 (technology analytics)
+- Sysco LABS (supply chain analytics)
+
+FREE LEARNING RESOURCES
+------------------------
+Online Courses (Free):
+- Kaggle Learn (kaggle.com/learn) - Best for beginners
+- Google Data Analytics Certificate (Coursera - audit free)
+- IBM Data Science Professional Certificate (Coursera - audit free)
+- Fast.ai Practical Data Ethics (fast.ai)
+- DataCamp (limited free content)
+
+YouTube Channels:
+- Ken Jee (data science career)
+- Krish Naik (ML tutorials in detail)
+- StatQuest with Josh Starmer (statistics)
+- Sentdex (Python for data science)
+- Codebasics (data analytics projects)
+
+Practice Datasets:
+- Kaggle Datasets (kaggle.com/datasets)
+- UCI Machine Learning Repository
+- Sri Lanka government open data (data.gov.lk)
+- World Bank Open Data
+- Awesome Public Datasets (GitHub)
+
+CERTIFICATIONS
+---------------
+- Google Data Analytics Professional Certificate
+- IBM Data Science Professional Certificate
+- Microsoft Certified: Azure Data Scientist Associate
+- Tableau Desktop Specialist
+- AWS Certified Data Analytics

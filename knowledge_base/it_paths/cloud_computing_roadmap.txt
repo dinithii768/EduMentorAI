@@ -1,0 +1,197 @@
+CLOUD COMPUTING CAREER ROADMAP FOR SRI LANKAN STUDENTS
+=======================================================
+
+OVERVIEW
+---------
+Cloud computing skills are in extreme demand globally and in Sri Lanka.
+Companies like Dialog, SLT, and all major banks are moving to cloud infrastructure.
+Remote work opportunities are excellent for cloud engineers.
+
+WHY CLOUD COMPUTING IN SRI LANKA?
+-----------------------------------
+- Dialog Axiata is AWS partner, actively moving to cloud
+- Sri Lanka Telecom partnered with Microsoft Azure
+- All major banks modernizing with cloud
+- Government Digital Transformation initiative (ICTA)
+- International tech companies offshore cloud work to Sri Lanka
+
+MAJOR CLOUD PROVIDERS
+----------------------
+1. Amazon Web Services (AWS) - Market leader, most jobs
+2. Microsoft Azure - Second largest, enterprise focus
+3. Google Cloud Platform (GCP) - AI/ML leader, growing
+4. Oracle Cloud - Strong in database and ERP space
+
+RECOMMENDED: Start with AWS (most opportunities in Sri Lanka)
+
+COMPLETE LEARNING ROADMAP
+--------------------------
+
+PHASE 1: FOUNDATIONS (Month 1-2)
+Networking Basics:
+- IP addressing and subnetting
+- DNS, HTTP/S, TCP/IP
+- Load balancers and firewalls
+- CDN concepts
+
+Linux Basics (Essential):
+- Command line navigation
+- File permissions
+- Process management
+- Shell scripting basics
+- Package management (apt, yum)
+Free resource: Linux Foundation free courses, OverTheWire Bandit
+
+Git & Version Control:
+- Git fundamentals
+- GitHub workflow
+- Branching and merging
+
+PHASE 2: CORE AWS SERVICES (Month 3-5)
+Compute:
+- EC2 (Virtual servers)
+- Lambda (Serverless functions)
+- ECS/EKS (Containers)
+- Elastic Beanstalk (PaaS)
+
+Storage:
+- S3 (Object storage)
+- EBS (Block storage)
+- EFS (File storage)
+- Glacier (Archive)
+
+Networking:
+- VPC (Virtual Private Cloud)
+- Security Groups and NACLs
+- Route 53 (DNS)
+- CloudFront (CDN)
+- API Gateway
+
+Databases:
+- RDS (Managed relational DB)
+- DynamoDB (NoSQL)
+- ElastiCache (Redis/Memcached)
+- Redshift (Data warehouse)
+
+Identity & Security:
+- IAM (Identity and Access Management)
+- KMS (Key management)
+- CloudTrail (Audit logging)
+- AWS Shield (DDoS protection)
+
+PHASE 3: DEVOPS ON CLOUD (Month 6-8)
+CI/CD:
+- CodePipeline, CodeBuild, CodeDeploy
+- GitHub Actions with AWS
+- Jenkins on EC2
+
+Infrastructure as Code:
+- CloudFormation (AWS native)
+- Terraform (Multi-cloud, highly recommended)
+  pip install terraform (brew install terraform on Mac)
+
+Containers & Orchestration:
+- Docker fundamentals
+- Amazon ECS (easier)
+- Amazon EKS (Kubernetes, advanced)
+- ECR (Container registry)
+
+Monitoring:
+- CloudWatch
+- X-Ray (distributed tracing)
+- AWS Config
+- CloudTrail
+
+PHASE 4: ADVANCED CLOUD (Month 9-12)
+Serverless Architecture:
+- Lambda + API Gateway + DynamoDB
+- Step Functions
+- EventBridge
+- SNS/SQS messaging
+
+Microservices:
+- Service mesh concepts
+- API management
+- Event-driven architecture
+- Domain-driven design
+
+Data Engineering on Cloud:
+- Glue (ETL)
+- Athena (SQL on S3)
+- Kinesis (streaming data)
+- EMR (Hadoop/Spark)
+
+AI/ML on Cloud:
+- SageMaker (complete ML platform)
+- Rekognition (computer vision)
+- Comprehend (NLP)
+- Polly (text to speech)
+- Lex (chatbots)
+
+CERTIFICATIONS PATH
+--------------------
+Beginner:
+1. AWS Certified Cloud Practitioner
+   Cost: USD 100
+   Exam: 65 questions, 90 minutes
+   Study time: 1-2 months part-time
+   
+Associate Level (Next step):
+2. AWS Certified Solutions Architect - Associate (SAA-C03)
+   Most popular, opens most jobs
+   Cost: USD 150
+   Study time: 2-4 months
+
+3. AWS Certified Developer - Associate
+   For developers who code on AWS
+   Cost: USD 150
+
+4. AWS Certified SysOps Administrator - Associate
+   For ops/infrastructure roles
+   Cost: USD 150
+
+Professional Level:
+5. AWS Certified Solutions Architect - Professional
+   Requires 2+ years hands-on experience
+   Cost: USD 300
+
+Specialty:
+6. AWS Certified Machine Learning - Specialty
+7. AWS Certified Security - Specialty
+8. AWS Certified Database - Specialty
+
+FREE STUDY RESOURCES
+----------------------
+- AWS Free Tier (create account, 12 months free)
+  aws.amazon.com/free
+- AWS Skill Builder (free courses)
+  explore.skillbuilder.aws
+- freeCodeCamp YouTube (AWS courses)
+- Stephane Maarek (Udemy, affordable)
+- Adrian Cantrill (high quality, acloud.guru)
+- TutorialsDojo practice exams (affordable)
+
+SALARY IN SRI LANKA
+---------------------
+Cloud Engineer (0-2 years): LKR 90,000-150,000
+Cloud Engineer (2-5 years): LKR 150,000-350,000
+Senior Cloud Engineer (5+ years): LKR 350,000-700,000
+Cloud Architect: LKR 500,000-1,200,000
+Remote (US companies): USD 3,000-15,000/month
+
+HANDS-ON PROJECTS
+------------------
+Beginner:
+1. Host a static website on S3 with CloudFront
+2. Deploy a web app on EC2 with auto-scaling
+3. Build a serverless API (Lambda + API Gateway + DynamoDB)
+
+Intermediate:
+4. CI/CD pipeline with CodePipeline
+5. Containerized application on ECS
+6. Multi-region high availability architecture
+
+Advanced:
+7. Complete microservices on EKS
+8. ML model deployment on SageMaker
+9. Data lake architecture with S3/Glue/Athena

@@ -1,0 +1,167 @@
+MOBILE APP DEVELOPMENT ROADMAP FOR SRI LANKAN STUDENTS
+======================================================
+
+OVERVIEW
+---------
+Mobile development is a high-demand skill in Sri Lanka with applications in
+banking, retail, healthcare, and entertainment sectors. Flutter (by Google) is
+particularly popular in Sri Lanka's app development scene.
+
+MOBILE DEVELOPMENT TRACKS
+---------------------------
+1. Flutter (Cross-platform) - RECOMMENDED FOR BEGINNERS
+   - One codebase: Android + iOS + Web + Desktop
+   - Language: Dart (easy to learn)
+   - Very popular in Sri Lanka (PickMe app uses Flutter)
+   - Google-backed, growing rapidly
+
+2. React Native (Cross-platform)
+   - Language: JavaScript/TypeScript
+   - Easier for web developers to transition
+   - Large ecosystem
+
+3. Native Android (Kotlin)
+   - Best performance for Android
+   - Language: Kotlin (modern, safe)
+   - Required for advanced Android features
+
+4. Native iOS (Swift)
+   - Required for iOS App Store
+   - Language: Swift (Apple)
+   - Requires Mac computer
+
+FLUTTER COMPLETE ROADMAP (Recommended)
+-----------------------------------------
+
+PHASE 1: DART LANGUAGE (Week 1-3)
+Install Flutter:
+- Visit flutter.dev
+- Download Flutter SDK for Windows/Mac/Linux
+- Install Android Studio or VS Code
+- Set up Android emulator
+
+Dart Basics:
+- Variables and data types
+- Functions and closures
+- Classes and OOP concepts
+- Async programming (Future, async/await)
+- Null safety (Dart's key feature)
+
+Free resource: DartPad (dartpad.dev) - no installation needed for practice
+
+PHASE 2: FLUTTER FUNDAMENTALS (Week 4-8)
+UI Widgets:
+- Stateless vs Stateful widgets
+- Container, Row, Column, Stack
+- ListView, GridView
+- Text, Image, Icon
+- Forms and validation
+- Navigation and routing
+
+State Management (Start simple):
+- setState() (basic)
+- Provider package (recommended for beginners)
+- Riverpod (modern approach)
+- BLoC (enterprise-grade)
+- GetX (popular in Sri Lanka)
+
+PHASE 3: FLUTTER INTERMEDIATE (Week 9-16)
+Networking:
+- HTTP package (http package)
+- Dio (advanced HTTP client)
+- REST API integration
+- JSON parsing
+- Firebase integration
+
+Local Storage:
+- SharedPreferences (simple key-value)
+- Hive (NoSQL, very fast)
+- SQLite (sqflite package)
+- Secure storage (for sensitive data)
+
+UI Advanced:
+- Custom animations
+- Custom painters
+- Responsive design
+- Dark/light theme switching
+- Localization (multi-language)
+
+Popular Packages:
+- cached_network_image (image caching)
+- flutter_svg (SVG support)
+- google_fonts (typography)
+- fl_chart (charts and graphs)
+- image_picker (camera/gallery)
+- permission_handler
+
+PHASE 4: BACKEND INTEGRATION (Week 17-24)
+Firebase Services:
+- Firebase Authentication (login)
+- Cloud Firestore (NoSQL database)
+- Firebase Storage (files/images)
+- Cloud Functions (serverless)
+- Firebase Analytics
+- Push Notifications (FCM)
+
+REST API:
+- Build your own backend (Node.js or Python)
+- Integrate third-party APIs
+- Handle authentication (JWT)
+- Offline-first architecture
+
+PHASE 5: PUBLISHING (Week 25-26)
+Google Play Store:
+- Create developer account (USD 25, one-time)
+- App signing with keystore
+- Build release APK/AAB
+- Play Store listing (screenshots, description)
+- Privacy policy required
+
+Apple App Store:
+- Apple Developer Program (USD 99/year)
+- TestFlight for beta testing
+- Xcode required (Mac only)
+- App Store Connect
+
+LOCAL APPS BUILT IN SRI LANKA (Flutter)
+------------------------------------------
+- PickMe (Ride-hailing)
+- Dialog MyDialog (Telecom)
+- BOC Mobile Banking
+- Keells Super (Retail)
+- Learn Lankan (Education)
+
+These companies hire Flutter developers!
+
+SALARY IN SRI LANKA
+---------------------
+Junior Flutter Developer: LKR 60,000-100,000
+Mid-level (2-3 years): LKR 100,000-200,000
+Senior (4+ years): LKR 200,000-400,000
+Remote (International): USD 1,500-6,000/month
+
+PORTFOLIO APPS TO BUILD
+------------------------
+1. To-Do List App (Flutter basics)
+2. Weather App (API integration)
+3. E-commerce App (complex UI)
+4. Chat App (Firebase Realtime/Firestore)
+5. Social Media Clone (Instagram/Twitter)
+6. Food Delivery App (maps integration)
+7. Banking App UI (complex animations)
+
+JOB SEARCH FOR MOBILE DEVELOPERS
+-----------------------------------
+Local companies:
+- PickMe (mobile focus)
+- Zone24x7
+- Arimac Digital
+- Pixel Softwares
+- Creative Software
+- Local startups (search on LinkedIn)
+
+Remote:
+- LinkedIn (filter by remote)
+- AngelList for startups
+- X-Team (accepts Sri Lankan devs)
+- Toptal (requires skill test)

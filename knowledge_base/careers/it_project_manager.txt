@@ -1,0 +1,175 @@
+IT PROJECT MANAGER CAREER IN SRI LANKA
+=======================================
+
+OVERVIEW
+---------
+IT Project Managers coordinate technology projects, ensuring delivery on time,
+within budget, and meeting quality standards. It is a senior role requiring both
+technical understanding and strong leadership skills.
+
+ROLE OVERVIEW
+--------------
+Responsibilities:
+- Define project scope, goals, and deliverables
+- Develop detailed project plans
+- Coordinate team members (developers, testers, designers)
+- Manage project budget and resources
+- Risk identification and mitigation
+- Stakeholder communication (clients, management, teams)
+- Ensure quality standards
+- Post-project review and lessons learned
+
+PATHWAY TO PROJECT MANAGEMENT
+--------------------------------
+Typical career path:
+Software Developer (2-3 years)
+        ↓
+Senior Developer / Tech Lead (2-3 years)
+        ↓
+Junior Project Manager / Scrum Master (2 years)
+        ↓
+Project Manager (3-5 years)
+        ↓
+Program Manager / PMO Manager
+        ↓
+VP Engineering / CTO / IT Director
+
+Alternative path:
+Business Analyst (2-3 years)
+        ↓
+Product Owner (Agile)
+        ↓
+Project Manager
+
+SALARY IN SRI LANKA
+--------------------
+Junior PM / Scrum Master: LKR 100,000-180,000
+Project Manager (3-5 years): LKR 180,000-400,000
+Senior PM (7+ years): LKR 400,000-700,000
+Program Manager: LKR 600,000-1,200,000
+IT Director/VP: LKR 1,000,000-2,500,000+
+
+International/Remote PM roles: USD 5,000-15,000/month
+
+CERTIFICATIONS
+---------------
+Most recognized:
+1. PMP - Project Management Professional
+   - Requires: 36 months PM experience (degree holders)
+   - Exam: 180 questions, 230 minutes
+   - Cost: USD 405 (PMI member) / USD 555 (non-member)
+   - Renewal: 60 PDUs every 3 years
+   - One of highest salary-boosting certs globally
+
+2. PRINCE2 (Practitioner)
+   - British methodology, used in government projects
+   - Foundation: No experience needed
+   - Practitioner: Foundation required
+   - Popular for UK-funded projects in Sri Lanka
+
+3. Certified Scrum Master (CSM)
+   - 2-day training + exam
+   - Good entry into Agile PM
+   - Cost: USD 400-600 including training
+   - Provider: Scrum Alliance
+
+4. PSM I, II, III (Professional Scrum Master)
+   - From Scrum.org
+   - More rigorous than CSM
+   - Cost: USD 150 per attempt
+
+5. PMI-ACP (Agile Certified Practitioner)
+   - Agile-focused PMP
+   - Requires 21 hours Agile education + experience
+
+6. CAPM (Associate PM)
+   - Entry-level PMP equivalent
+   - Less experience required
+   - Good for those with 0-1 years experience
+
+TOOLS EXPERTISE REQUIRED
+--------------------------
+Project Management:
+- Jira (most common in Sri Lanka's IT companies)
+- Microsoft Project
+- Asana
+- Monday.com
+- Trello (smaller teams)
+
+Documentation:
+- Confluence
+- SharePoint
+- Google Workspace
+- Notion
+
+Communication:
+- Slack
+- Microsoft Teams
+- Zoom
+- Google Meet
+
+Version Control (understanding):
+- GitHub/GitLab (need to understand, not code)
+- CI/CD concepts
+
+Budget Management:
+- Microsoft Excel (advanced)
+- Project financial tools
+
+KEY SKILLS FOR PROJECT MANAGERS
+---------------------------------
+Technical:
+- Understanding of SDLC (Software Development Lifecycle)
+- Agile/Scrum/Kanban methodology
+- Risk management frameworks
+- Quality management
+- Change management
+
+Soft Skills (Critical):
+- Leadership without authority
+- Conflict resolution
+- Client management
+- Negotiation
+- Verbal and written communication
+- Emotional intelligence
+- Problem-solving under pressure
+- Decision making
+
+Business:
+- Financial management
+- Contract management
+- Vendor management
+- Strategic thinking
+
+COMPANIES WITH PM ROLES IN SRI LANKA
+---------------------------------------
+Premium:
+- Virtusa (large projects, international clients)
+- IFS (enterprise ERP implementation)
+- Accenture (consulting projects)
+- HCL Sri Lanka
+- Cognizant Sri Lanka
+
+Mid-tier:
+- 99x Technology
+- Calcey Technologies
+- Pearson Lanka
+- hSenid Software
+
+Government:
+- ICTA (IT projects)
+- Central Bank IT projects
+- Sri Lanka Customs modernization
+- Government cloud projects
+
+PROFESSIONAL DEVELOPMENT
+--------------------------
+Communities:
+- PMI Sri Lanka Chapter (pmi.org/chapters/sri-lanka)
+- Project Management Society at universities
+- CSSL Project Management SIG
+
+Events:
+- PMI Sri Lanka Annual Conference
+- Agile Sri Lanka Conference
+- Project Management Excellence Awards

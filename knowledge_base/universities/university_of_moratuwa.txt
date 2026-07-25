@@ -1,0 +1,181 @@
+UNIVERSITY OF MORATUWA - COMPLETE GUIDE
+========================================
+
+OVERVIEW
+---------
+University of Moratuwa (UOM) is the premier technological university in Sri Lanka,
+established in 1972. Ranked consistently as Sri Lanka's top engineering and technology
+university. Located in Moratuwa, 20km south of Colombo.
+
+FACULTIES
+----------
+1. Faculty of Engineering
+   - Civil Engineering
+   - Electrical Engineering
+   - Electronic & Telecommunication Engineering
+   - Mechanical Engineering
+   - Chemical & Process Engineering
+   - Computer Science & Engineering
+   - Materials Science & Engineering
+
+2. Faculty of Information Technology
+   - Information Technology
+   - Computer Science & Engineering (IT Faculty)
+
+3. Faculty of Architecture
+   - Architecture
+   - Town & Country Planning
+   - Quantity Surveying
+
+4. Faculty of Business Studies & Finance
+   - Business Administration
+   - Finance
+   - Management of Technology
+
+INFORMATION TECHNOLOGY DEGREE - DETAILED
+------------------------------------------
+Degree: Bachelor of Science in Information Technology
+Duration: 4 years
+Medium: English
+
+Semester 1:
+- Programming in C
+- Mathematics I (Calculus & Linear Algebra)
+- Communication Skills
+- Introduction to IT
+- Digital Logic Design
+
+Semester 2:
+- Object-Oriented Programming (Java)
+- Mathematics II (Discrete Math)
+- Database Systems I
+- Computer Organization
+- Technical Writing
+
+Year 2:
+- Data Structures & Algorithms
+- Database Systems II
+- Operating Systems
+- Computer Networks I
+- Web Application Development
+- Software Engineering I
+
+Year 3:
+- Software Engineering II
+- Artificial Intelligence
+- Mobile Application Development
+- Information Security
+- Human-Computer Interaction
+- Industrial Training (6 months mandatory)
+
+Year 4:
+- Machine Learning
+- Cloud Computing & DevOps
+- Research Project
+- Entrepreneurship
+- Professional Development
+- Elective Modules (IoT, Blockchain, AR/VR)
+
+COMPUTER SCIENCE & ENGINEERING - DETAILED
+-------------------------------------------
+This is Sri Lanka's most competitive CS program.
+Z-score requirement: Typically 1.8-2.2 (very competitive)
+
+Special features:
+- Mandatory 6-month industrial training in Year 3
+- Strong industry partnerships
+- State-of-the-art computing labs
+- High employment rate (98% within 6 months)
+
+ADMISSION REQUIREMENTS
+-----------------------
+For IT Degree:
+- Combined Mathematics: Minimum B pass
+- Physics: Minimum C pass
+- Third subject: Any
+- Z-score: 1.5-1.9 (varies annually)
+- IELTS not required (English medium from secondary)
+
+For CS&E Degree:
+- Combined Mathematics: Minimum A pass
+- Physics: Minimum B pass
+- Z-score: 1.8-2.2 (most competitive in Sri Lanka)
+
+INDUSTRIAL TRAINING PROGRAM
+-----------------------------
+- Mandatory for ALL undergraduate programs
+- Duration: 6 months (typically in Year 3)
+- Placement partners: 200+ companies
+- Average stipend: LKR 25,000-80,000/month
+- Some international placements available
+- Top companies: WSO2, Dialog Axiata, IFS, Virtusa, 99x
+
+FEES AND COSTS
+---------------
+Government University (Free Education):
+- Tuition: Free
+- Registration: LKR 8,000/year
+- Laboratory: LKR 5,000/year
+- Student union fee: LKR 1,000/year
+
+SCHOLARSHIPS AVAILABLE AT UOM
+--------------------------------
+1. Mahapola Higher Education Scholarship
+2. Bursary Scheme for low-income students
+3. Dean's List Scholarship (Top 10% get monthly allowance)
+4. Industry-sponsored scholarships from Dialog, IFS, etc.
+
+CAREER OUTCOMES
+----------------
+UOM graduates are among the highest paid in Sri Lanka:
+- Software Engineer: LKR 80,000-150,000/month (local)
+- Software Engineer (international companies): USD 1,000-3,000/month
+- Senior roles within 3-5 years: LKR 200,000-500,000/month
+- Many graduates work abroad: Australia, UK, Canada, Singapore, USA
+
+TOP EMPLOYERS RECRUITING UOM GRADUATES
+----------------------------------------
+International Companies:
+- Google (via LinkedIn campus hiring)
+- Amazon
+- Microsoft
+- SAP
+- Accenture
+
+Local Companies:
+- WSO2
+- IFS R&D International
+- Virtusa
+- 99x Technology
+- Dialog Axiata
+- hSenid Software
+- Calcey Technologies
+- Sysco LABS Sri Lanka
+
+RESEARCH AND INNOVATION
+------------------------
+- Center for Intelligent Systems Research
+- Machine Intelligence Research Group
+- Cybersecurity Research Lab
+- IoT Research Center
+- Annual Moratuwa Research Symposium (MERCON)
+- Publications in IEEE, ACM, Elsevier journals
+
+CONTACT INFORMATION
+--------------------
+Address: Bandaranayake Mawatha, Moratuwa 10400
+Phone: +94 11 2650301
+Email: info@mrt.ac.lk
+Website: www.mrt.ac.lk
+IT Faculty: it@mrt.ac.lk
+
+STUDENT FACILITIES
+-------------------
+- High-speed fiber internet (1Gbps campus network)
+- Modern computing labs (500+ workstations)
+- 24/7 library access
+- Hostel accommodation (priority to outstation students)
+- Sports complex
+- IEEE, ACM, AIESEC student chapters
+- Annual hackathon: MoraHack
+- TechTrinity tech festival
