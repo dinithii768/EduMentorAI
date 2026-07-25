@@ -1,0 +1,456 @@
+COMPUTER SCIENCE DEGREE IN SRI LANKA - COMPLETE GUIDE
+======================================================
+
+OVERVIEW
+---------
+Computer Science is the most popular and career-oriented degree in Sri Lanka's
+IT sector. It covers theoretical foundations of computing combined with practical
+software development skills. CS graduates are among the highest-paid professionals
+in Sri Lanka with strong local and international opportunities.
+
+DIFFERENCE: CS vs IT vs SOFTWARE ENGINEERING
+----------------------------------------------
+Computer Science (CS):
+- More theoretical and mathematical
+- Algorithms, data structures, AI, systems
+- Better for research and deep technical roles
+- Stronger foundation for postgraduate studies
+
+Information Technology (IT):
+- More practical and applied
+- Networking, databases, web systems
+- Better for immediate industry entry
+- Business and technical mix
+
+Software Engineering (SE):
+- Process and methodology focused
+- SDLC, testing, project management
+- Best for large-scale software development
+- Agile, DevOps, quality assurance
+
+Recommendation: If you are strong in Mathematics → CS
+               If you want quick industry entry → IT or SE
+               If you like management + tech → SE
+
+UNIVERSITIES OFFERING CS IN SRI LANKA
+---------------------------------------
+Government Universities (Free Education):
+
+1. University of Colombo - Faculty of Science
+   Degree: BSc (Special) in Computer Science
+   Duration: 4 years
+   Z-score: 1.2-1.8 (varies annually)
+   Strength: AI, Machine Learning, Research
+
+2. University of Moratuwa - Faculty of IT / Faculty of Engineering
+   Degree: BSc in Information Technology / BSc Eng in CSE
+   Duration: 4 years
+   Z-score: 1.5-2.2 (most competitive)
+   Strength: Industry connections, Engineering depth
+
+3. University of Peradeniya - Faculty of Engineering
+   Degree: BSc Eng in Computer Engineering
+   Duration: 4 years
+   Z-score: 1.7-2.0
+   Strength: Hardware + Software, Research
+
+4. University of Kelaniya - Faculty of Computing & Technology
+   Degree: BSc (Hons) in Computer Science
+   Duration: 4 years
+   Z-score: 1.0-1.4
+   Strength: Affordable living (Kelaniya area)
+
+5. University of Sri Jayewardenepura - Faculty of Applied Sciences
+   Degree: BSc (Hons) in Computer Science
+   Duration: 4 years
+   Z-score: 1.0-1.5
+   Strength: Research, Statistics integration
+
+6. University of Jaffna - Faculty of Science
+   Degree: BSc (Special) in Computer Science
+   Duration: 4 years
+   Z-score: 0.8-1.3
+   Strength: Less competition, good quality education
+
+7. Sabaragamuwa University - Faculty of Computing
+   Degree: BSc (Hons) in Computing and Information Systems
+   Duration: 4 years
+   Z-score: 0.8-1.2
+   Strength: IT + Business mix
+
+Private Universities (Paid):
+
+8. SLIIT - Faculty of Computing
+   Degree: BSc (Hons) in Computer Science
+   Duration: 4 years
+   Fees: LKR 1,400,000 - 1,600,000 total
+   Strength: Industry links, modern curriculum
+
+9. NSBM - Faculty of Computing
+   Degree: BSc (Hons) Computer Science (Plymouth UK)
+   Duration: 4 years
+   Fees: LKR 1,600,000 - 1,800,000 total
+   Strength: UK dual degree, green campus
+
+10. IIT - Faculty of Computing
+    Degree: BSc (Hons) Computer Science (University of Westminster, UK)
+    Duration: 3 years + 1 year foundation
+    Fees: LKR 2,200,000 - 2,500,000 total
+    Strength: UK degree recognition, Colombo location
+
+COMPLETE CS CURRICULUM (4 YEAR BREAKDOWN)
+-------------------------------------------
+
+YEAR 1 - FOUNDATIONS
+----------------------
+Semester 1:
+- Introduction to Programming (Python/Java)
+  Topics: variables, loops, functions, basic OOP
+  Assessment: Programming assignments + final exam
+
+- Mathematics for Computing I
+  Topics: Sets, logic, number theory, proof techniques
+  Assessment: Tutorial assignments + exam
+
+- Digital Systems and Computer Organization
+  Topics: Binary, logic gates, CPU architecture, memory
+  Assessment: Lab practicals + exam
+
+- Communication Skills for Computing
+  Topics: Technical writing, presentations, professional skills
+  Assessment: Reports and presentations
+
+- Introduction to Databases
+  Topics: ER diagrams, SQL basics, relational model
+  Assessment: Lab assignments + exam
+
+Semester 2:
+- Object-Oriented Programming (Java/C++)
+  Topics: Classes, inheritance, polymorphism, interfaces
+  Assessment: OOP project + exam
+
+- Mathematics for Computing II
+  Topics: Calculus, linear algebra, probability basics
+  Assessment: Problem sets + exam
+
+- Data Structures and Algorithms I
+  Topics: Arrays, linked lists, stacks, queues, trees
+  Assessment: Implementation assignments + exam
+
+- Web Technologies Fundamentals
+  Topics: HTML5, CSS3, basic JavaScript
+  Assessment: Website project
+
+- Operating Systems Fundamentals
+  Topics: Processes, memory, file systems
+  Assessment: Lab work + exam
+
+YEAR 2 - CORE CS
+------------------
+Semester 3:
+- Data Structures and Algorithms II
+  Topics: Graphs, heaps, hash tables, sorting algorithms
+  Assessment: Algorithm implementation + complexity analysis
+
+- Database Management Systems
+  Topics: Advanced SQL, normalization, transactions, indexing
+  Assessment: Database design project + exam
+
+- Software Engineering I
+  Topics: SDLC, requirements engineering, UML, design patterns
+  Assessment: Group software project
+
+- Computer Networks I
+  Topics: OSI model, TCP/IP, routing, switching
+  Assessment: Network configuration lab + exam
+
+- Discrete Mathematics
+  Topics: Graph theory, combinatorics, recurrences, generating functions
+  Assessment: Problem sets + exam
+
+Semester 4:
+- Algorithms and Complexity
+  Topics: Big-O analysis, greedy, dynamic programming, NP-completeness
+  Assessment: Algorithm design assignments + exam
+
+- Software Engineering II
+  Topics: Agile, testing, software quality, maintenance
+  Assessment: Continue group project + exam
+
+- Computer Networks II
+  Topics: Security, wireless, protocols, socket programming
+  Assessment: Network programming project
+
+- Human Computer Interaction
+  Topics: UI/UX design principles, usability testing, accessibility
+  Assessment: UI design project
+
+- Statistics and Probability
+  Topics: Distributions, hypothesis testing, regression
+  Assessment: Statistical analysis project
+
+YEAR 3 - ADVANCED TOPICS
+--------------------------
+Semester 5:
+- Artificial Intelligence
+  Topics: Search algorithms, knowledge representation, reasoning
+  Assessment: AI implementation project + exam
+
+- Machine Learning
+  Topics: Supervised learning, unsupervised learning, neural networks
+  Assessment: ML project on real dataset + exam
+
+- Distributed Systems
+  Topics: Concurrency, consistency, distributed databases, cloud
+  Assessment: Distributed application project
+
+- Information Security
+  Topics: Cryptography, authentication, network security, ethical hacking basics
+  Assessment: Security audit project + exam
+
+- Research Methods in Computing
+  Topics: Literature review, research design, academic writing
+  Assessment: Research proposal (preparation for final year)
+
+Semester 6:
+- Mobile Application Development
+  Topics: Flutter/React Native, mobile UI, APIs, device features
+  Assessment: Mobile app project
+
+- Cloud Computing
+  Topics: AWS/Azure/GCP services, microservices, containerization
+  Assessment: Cloud deployment project
+
+- Compiler Design
+  Topics: Lexical analysis, parsing, code generation (theory heavy)
+  Assessment: Mini compiler implementation + exam
+
+- Big Data Technologies
+  Topics: Hadoop, Spark, data pipelines, streaming
+  Assessment: Big data analysis project
+
+- Elective I (Choose one):
+  * Computer Vision
+  * Natural Language Processing
+  * Internet of Things
+  * Bioinformatics
+
+YEAR 4 - SPECIALIZATION & RESEARCH
+-------------------------------------
+Semester 7:
+- Final Year Research Project (Part 1)
+  Topics: Research proposal, literature review, initial implementation
+  Assessment: Proposal presentation + progress report
+
+- Advanced Topics in AI/ML
+  Topics: Deep learning, transformers, generative AI
+  Assessment: Research paper reproduction + exam
+
+- Software Architecture
+  Topics: Microservices, event-driven, serverless, architectural patterns
+  Assessment: Architecture design document
+
+- Elective II
+- Elective III
+
+Semester 8:
+- Final Year Research Project (Part 2)
+  Topics: Complete implementation, results, thesis writing
+  Assessment: Thesis submission + oral viva voce
+
+- Entrepreneurship in IT
+  Topics: Startup ecosystem, business models, funding, marketing
+  Assessment: Business plan presentation
+
+- Professional Ethics and Legal Issues
+  Topics: IP law, data protection, professional conduct, Sri Lanka ICT laws
+  Assessment: Case study analysis
+
+- Industrial Internship (some universities)
+  Duration: 3-6 months (integrated or before Year 4)
+  Assessment: Internship report + supervisor evaluation
+
+ADMISSION REQUIREMENTS - DETAILED
+------------------------------------
+Government University CS Programs:
+
+A/L Subject Requirements:
+Option A (Most common for CS):
+- Combined Mathematics (compulsory)
+- Physics
+- Chemistry OR ICT OR Biology
+
+Option B (Some universities accept):
+- Combined Mathematics
+- Physics
+- Any third subject with S pass
+
+Minimum Grade Requirements:
+- For Colombo/Moratuwa: B or above in Combined Maths
+- For other universities: C pass in Combined Maths
+- English: O/L credit (C or above) required by most universities
+
+Z-score Guide (Approximate, changes annually):
+- Moratuwa CS&E: 1.8 - 2.2 (highest)
+- Peradeniya Comp Eng: 1.7 - 2.0
+- Colombo CS: 1.2 - 1.8
+- Sri Jayewardenepura: 1.0 - 1.5
+- Kelaniya: 1.0 - 1.4
+- Ruhuna: 0.8 - 1.2
+- Sabaragamuwa: 0.8 - 1.2
+- Jaffna: 0.8 - 1.3
+
+Note: Z-scores change every year based on performance.
+Check UGC official website for current year cutoffs.
+Website: ugc.ac.lk
+
+SCHOLARSHIP OPPORTUNITIES FOR CS STUDENTS
+-------------------------------------------
+Government Scholarships:
+- Mahapola Scholarship: LKR 5,000/month (income-based)
+- Bursary Scheme: LKR 2,500-5,000/month (need-based)
+- Both cannot be received simultaneously
+
+University-based:
+- Dean's List Award (top 10% each semester)
+- Best Student Award (annual)
+- Research Excellence Award
+
+Industry Scholarships:
+- Dialog Axiata Merit Scholarship
+- WSO2 Academic Scholarship
+- hSenid Software Scholarship
+- John Keells Foundation
+
+International:
+- Chevening (UK Masters after graduation)
+- MEXT (Japan - can apply during final year)
+- Australia Awards (after completing degree)
+- Fulbright (USA - highly competitive)
+
+WHAT YOU CAN DO WITH A CS DEGREE
+-----------------------------------
+Technical Roles:
+- Software Engineer (most common)
+- Data Scientist / Machine Learning Engineer
+- Cybersecurity Analyst / Ethical Hacker
+- Cloud Engineer / DevOps Engineer
+- Mobile App Developer
+- Game Developer
+- Embedded Systems Engineer
+- Research Scientist
+
+Management Roles (with experience):
+- IT Project Manager
+- Product Manager
+- Engineering Manager
+- CTO / Technical Director
+- IT Consultant
+
+Research / Academia:
+- Lecturer at university (need MSc/PhD)
+- Research Scientist
+- PhD Candidate (scholarship possible)
+
+Entrepreneurship:
+- Tech startup founder
+- Freelance developer
+- IT consulting firm
+
+POSTGRADUATE OPTIONS AFTER CS DEGREE
+---------------------------------------
+Local Postgraduate:
+- MSc Computer Science (Colombo, Moratuwa, Kelaniya)
+- MSc Data Science
+- MSc AI
+- MBA in IT Management
+- PhD (scholarship from university)
+
+International Postgraduate (Scholarships available):
+- United Kingdom: MSc (1 year) at UK universities
+- Australia: MSc (1.5-2 years)
+- Japan: MSc/PhD (MEXT scholarship covers everything)
+- Germany: MSc (mostly free even for international students)
+- USA: PhD (fully funded positions common in CS)
+- Canada: MSc/PhD
+
+TOP BOOKS FOR CS STUDENTS
+---------------------------
+Algorithms:
+- "Introduction to Algorithms" (CLRS) - The Bible of algorithms
+- "Algorithm Design" by Kleinberg & Tardos
+- "Cracking the Coding Interview" - For job interviews
+
+Programming:
+- "Clean Code" by Robert C. Martin - Must read
+- "The Pragmatic Programmer" - Professional skills
+- "Design Patterns" by Gang of Four
+
+AI/ML:
+- "Artificial Intelligence: A Modern Approach" (AIMA) - Standard textbook
+- "Hands-on Machine Learning" by Aurélien Géron
+- "Deep Learning" by Goodfellow, Bengio, Courville
+
+Databases:
+- "Database System Concepts" by Silberschatz - Standard textbook
+
+Networking:
+- "Computer Networking: A Top-Down Approach" by Kurose & Ross
+
+TIPS FOR CS STUDENTS IN SRI LANKA
+------------------------------------
+From Day 1:
+1. Start coding immediately, do not just study theory
+2. Create GitHub account and push every project
+3. Join IEEE Student Branch at your university
+4. Attend tech meetups in Colombo (even if in Kandy/Galle, worth the trip)
+5. Start competitive programming (HackerRank, LeetCode) from Year 1
+
+Year 2-3:
+6. Apply for internships from Year 2 (many companies accept second-years)
+7. Build at least one complete project each semester
+8. Start contributing to open source projects
+9. Attend hackathons - great networking and prize money
+10. Look into research opportunities with lecturers
+
+Year 4:
+11. Choose final year project that solves a real problem (better impressions)
+12. Start job applications 6 months before graduation
+13. Prepare for technical interviews (LeetCode, system design)
+14. Build professional LinkedIn and GitHub profiles
+15. Network - most Sri Lankan IT jobs filled through referrals
+
+ANNUAL TECH EVENTS TO ATTEND
+------------------------------
+Colombo:
+- IEEE ICIIS Conference (Moratuwa)
+- SLIIT Research Symposium
+- Google DevFest Colombo
+- AWS Community Day Sri Lanka
+- Dialog DevFest
+- Hack Moratuwa (hackathon)
+- RootCon (cybersecurity)
+
+Online:
+- Google I/O (annual)
+- AWS re:Invent (annual)
+- PyCon (Python conference)
+- NeurIPS, ICML (AI/ML research)
+
+CONTACT UGC FOR UNIVERSITY ADMISSIONS
+----------------------------------------
+University Grants Commission (UGC) Sri Lanka:
+Address: No.20, Ward Place, Colombo 07
+Phone: +94 11 2695310
+Email: info@ugc.ac.lk
+Website: www.ugc.ac.lk
+
+University Admissions Office:
+Website: admission.ugc.ac.lk
+This is where Z-scores and course selection happen
+
+Check every August for:
+- A/L results release
+- Z-score cutoff announcements
+- University selection form (online)
+- Course allocation results
