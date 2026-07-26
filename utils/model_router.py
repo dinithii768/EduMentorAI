@@ -129,7 +129,15 @@ class ModelRouter:
         temperature: float,
         max_tokens: int
     ) -> str:
-        """Call Groq API."""
+        """Call Groq API with decommissioned model fallback."""
+        # Fix decommissioned models
+        model_replacements = {
+            "llama-3.1-70b-versatile": "llama-3.3-70b-versatile",
+            "llama-3.1-70b": "llama-3.3-70b-versatile",
+            "mixtral-8x7b-32768": "llama-3.1-8b-instant"
+        }
+        model = model_replacements.get(model, model)
+
         try:
             client = self.get_groq_client()
             response = client.chat.completions.create(
@@ -142,12 +150,24 @@ class ModelRouter:
 
         except Exception as e:
             error_str = str(e)
-            if "rate_limit" in error_str.lower():
+            if "decommissioned" in error_str.lower():
+                # Try with 8b fallback
+                try:
+                    client = self.get_groq_client()
+                    response = client.chat.completions.create(
+                        model="llama-3.1-8b-instant",
+                        messages=messages,
+                        temperature=temperature,
+                        max_tokens=max_tokens
+                    )
+                    return response.choices[0].message.content
+                except Exception as e2:
+                    raise RuntimeError(f"Groq fallback failed: {e2}")
+            elif "rate_limit" in error_str.lower():
                 return self._handle_rate_limit(
                     messages, temperature, max_tokens
                 )
             raise RuntimeError(f"Groq API error: {e}")
-
     def _call_openrouter(
         self,
         model: str,
@@ -206,3 +226,4 @@ class ModelRouter:
     def get_model_info(self, task: str) -> Dict[str, Any]:
         """Get model info for a task."""
         return MODEL_CONFIG.get(task, {})
+    

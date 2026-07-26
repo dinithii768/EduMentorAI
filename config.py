@@ -1,9 +1,13 @@
 """
 EduMentor AI - Configuration
-Central configuration for all system components
+Developer: Sharadha Pathirana
 """
 import os
 import streamlit as st
+from dotenv import load_dotenv
+
+# Load .env file FIRST
+load_dotenv()
 
 # ============================================================
 # APPLICATION METADATA
@@ -12,14 +16,10 @@ APP_NAME = "EduMentor AI"
 APP_VERSION = "1.0.0"
 APP_DESCRIPTION = "Intelligent Education Advisory System for Sri Lankan Students"
 APP_ICON = "🎓"
+APP_DEVELOPER = "Sharadha Pathirana"
 
 # ============================================================
-# MODEL CONFIGURATION
-# Model Selection Strategy:
-# - Fast routing/classification → Groq Llama 3.1 8B (ultra-low latency)
-# - RAG retrieval + reranking → Groq Llama 3.1 8B (fast, cheap)
-# - Deep reasoning/synthesis → OpenRouter Claude 3.5 Haiku (quality)
-# - Reflection/critique → OpenRouter Mistral 7B (balanced)
+# MODEL CONFIGURATION - UPDATED 2025
 # ============================================================
 MODEL_CONFIG = {
     "router": {
@@ -27,42 +27,42 @@ MODEL_CONFIG = {
         "model": "llama-3.1-8b-instant",
         "temperature": 0.1,
         "max_tokens": 256,
-        "description": "Intent routing - ultra-fast, near-zero cost"
+        "description": "Intent routing - ultra-fast"
     },
     "rag_agent": {
         "provider": "groq",
         "model": "llama-3.1-8b-instant",
         "temperature": 0.3,
         "max_tokens": 1024,
-        "description": "RAG synthesis - fast retrieval responses"
+        "description": "RAG synthesis - fast retrieval"
     },
     "career_agent": {
-        "provider": "openrouter",
-        "model": "anthropic/claude-3-haiku",
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
         "temperature": 0.5,
         "max_tokens": 2048,
-        "description": "Career planning - higher reasoning quality"
+        "description": "Career planning - quality reasoning"
     },
     "admission_agent": {
-        "provider": "openrouter",
-        "model": "anthropic/claude-3-haiku",
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
         "temperature": 0.3,
         "max_tokens": 2048,
-        "description": "Admission guidance - accurate structured output"
+        "description": "Admission guidance - accurate output"
     },
     "reflection_agent": {
         "provider": "groq",
-        "model": "llama-3.1-70b-versatile",
+        "model": "llama-3.3-70b-versatile",
         "temperature": 0.2,
         "max_tokens": 1024,
-        "description": "Self-critique - strong reasoning at moderate cost"
+        "description": "Self-critique - quality review"
     },
     "orchestrator": {
         "provider": "groq",
         "model": "llama-3.1-8b-instant",
         "temperature": 0.1,
         "max_tokens": 512,
-        "description": "Task decomposition - lightweight coordinator"
+        "description": "Lightweight coordinator"
     }
 }
 
@@ -93,36 +93,34 @@ AGENT_CONFIG = {
 # ============================================================
 KB_DOMAINS = [
     "universities",
-    "courses", 
+    "courses",
     "scholarships",
     "careers",
     "it_paths"
 ]
 
-# ============================================================
-# UI CONFIGURATION
-# ============================================================
-UI_CONFIG = {
-    "primary_color": "#667eea",
-    "secondary_color": "#764ba2",
-    "accent_color": "#f093fb",
-    "background_color": "#0a0a1a",
-    "card_color": "#1a1a2e",
-    "text_color": "#ffffff",
-    "success_color": "#00d4aa",
-    "warning_color": "#ffd700",
-    "error_color": "#ff6b6b"
-}
-
 def get_api_keys():
-    """Safely retrieve API keys from Streamlit secrets or environment."""
-    try:
-        groq_key = st.secrets.get("GROQ_API_KEY", os.environ.get("GROQ_API_KEY", ""))
-        openrouter_key = st.secrets.get("OPENROUTER_API_KEY", os.environ.get("OPENROUTER_API_KEY", ""))
-    except Exception:
-        groq_key = os.environ.get("GROQ_API_KEY", "")
-        openrouter_key = os.environ.get("OPENROUTER_API_KEY", "")
-    
+    """Get API keys from .env, environment, or Streamlit secrets."""
+    groq_key = ""
+    openrouter_key = ""
+
+    # Priority 1: Environment variables (.env loaded by dotenv)
+    groq_key = os.environ.get("GROQ_API_KEY", "")
+    openrouter_key = os.environ.get("OPENROUTER_API_KEY", "")
+
+    # Priority 2: Streamlit secrets (for cloud deployment)
+    if not groq_key:
+        try:
+            groq_key = st.secrets.get("GROQ_API_KEY", "")
+        except Exception:
+            pass
+
+    if not openrouter_key:
+        try:
+            openrouter_key = st.secrets.get("OPENROUTER_API_KEY", "")
+        except Exception:
+            pass
+
     return {
         "groq": groq_key,
         "openrouter": openrouter_key
