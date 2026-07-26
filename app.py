@@ -58,34 +58,86 @@ def init_session_state():
 # ============================================================
 @st.cache_resource(show_spinner=False)
 def initialize_rag_system():
+    """Initialize RAG - auto ingest on cloud."""
     try:
+        import gc
+        gc.collect()
+
         from rag.embeddings import EmbeddingManager
         from rag.vector_store import VectorStoreManager
         from rag.retriever import RAGRetriever
         from utils.model_router import ModelRouter
         from agents.orchestrator import OrchestratorAgent
 
-        emb = EmbeddingManager(model_name=RAG_CONFIG["embedding_model"])
+        # Step 1: Embeddings
+        emb = EmbeddingManager(
+            model_name=RAG_CONFIG["embedding_model"]
+        )
+
+        # Step 2: Vector Store
         vs = VectorStoreManager(
             persist_directory=RAG_CONFIG["vector_store_path"],
             collection_name=RAG_CONFIG["collection_name"],
             embedding_manager=emb
         )
+
+        # Step 3: Check if empty - auto ingest
         stats = vs.get_collection_stats()
+
         if stats["total_documents"] == 0:
-            return None, "empty"
+            st.info(
+                "📚 First time setup - Loading knowledge base..."
+                " Please wait 2-3 minutes."
+            )
 
+            # Auto ingest
+            from rag.document_loader import DocumentLoader
+
+            loader = DocumentLoader(
+                knowledge_base_path="./knowledge_base",
+                chunk_size=512,
+                chunk_overlap=64
+            )
+
+            documents = loader.load_all_documents()
+
+            if documents:
+                vs.add_documents(
+                    documents=documents,
+                    batch_size=50,
+                    show_progress=False
+                )
+                st.success(
+                    f"✅ Loaded {len(documents)} "
+                    f"knowledge chunks!"
+                )
+            else:
+                return None, "empty"
+
+        # Step 4: Retriever
         ret = RAGRetriever(
-            vector_store=vs, top_k=RAG_CONFIG["top_k"],
-            similarity_threshold=RAG_CONFIG["similarity_threshold"]
+            vector_store=vs,
+            top_k=RAG_CONFIG["top_k"],
+            similarity_threshold=RAG_CONFIG[
+                "similarity_threshold"
+            ]
         )
+
+        # Step 5: Model Router
         mr = ModelRouter()
-        orch = OrchestratorAgent(retriever=ret, model_router=mr)
+
+        # Step 6: Orchestrator
+        orch = OrchestratorAgent(
+            retriever=ret,
+            model_router=mr
+        )
+
+        gc.collect()
         return orch, "success"
+
     except Exception as e:
+        print(f"❌ Init error: {e}")
         return None, str(e)
-
-
 # ============================================================
 # HERO HEADER
 # ============================================================
