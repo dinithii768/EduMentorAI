@@ -1,0 +1,149 @@
+CYBERSECURITY ANALYST CAREER IN SRI LANKA
+==========================================
+
+OVERVIEW
+---------
+Cybersecurity is one of the fastest-growing fields globally with a massive talent
+shortage. Sri Lanka's banking, telecom, and government sectors are actively hiring
+cybersecurity professionals. International remote opportunities are also abundant.
+
+CAREER PATHS IN CYBERSECURITY
+--------------------------------
+1. Security Operations Center (SOC) Analyst
+   - Monitor security alerts, investigate incidents
+   - Entry-level friendly
+   - Salary: LKR 70,000-120,000
+
+2. Penetration Tester (Ethical Hacker)
+   - Test systems for vulnerabilities
+   - Requires technical skills
+   - Salary: LKR 120,000-350,000
+
+3. Security Engineer
+   - Build and maintain security infrastructure
+   - Salary: LKR 150,000-400,000
+
+4. Incident Response Analyst
+   - Respond to and manage security breaches
+   - Salary: LKR 130,000-350,000
+
+5. Cloud Security Specialist
+   - Secure cloud infrastructure
+   - Salary: LKR 200,000-500,000
+
+6. Cybersecurity Consultant
+   - Advise organizations on security posture
+   - Salary: LKR 300,000-800,000
+
+ESSENTIAL SKILLS
+-----------------
+Fundamentals:
+- Networking (TCP/IP, DNS, HTTP/S, firewalls)
+- Operating Systems (Linux essential, Windows)
+- Programming (Python for scripting, Bash)
+- Cryptography basics
+- Database security
+
+Security Tools:
+- Wireshark (network analysis)
+- Nmap (network scanning)
+- Metasploit (penetration testing)
+- Burp Suite (web application testing)
+- Nessus (vulnerability scanning)
+- Splunk (SIEM)
+- Kali Linux (security testing OS)
+
+LEARNING RESOURCES
+-------------------
+Free:
+- TryHackMe (tryhackme.com) - Most beginner friendly, free tier
+- HackTheBox (hackthebox.com) - Intermediate/advanced
+- OWASP Top 10 (owasp.org) - Web security fundamentals
+- Cybrary (cybrary.it) - Free courses
+- Professor Messer (YouTube) - CompTIA prep
+
+Books:
+- "The Web Application Hacker's Handbook"
+- "Hacking: The Art of Exploitation"
+- "CompTIA Security+ Study Guide"
+
+CERTIFICATIONS (In order of priority)
+---------------------------------------
+Entry Level:
+1. CompTIA Security+ (~USD 370 exam)
+   Most recognized entry-level certification
+   Salary boost: 20-30%
+
+2. CEH - Certified Ethical Hacker (EC-Council)
+   Globally recognized, especially in Asia
+
+3. CompTIA Network+ (prerequisite knowledge)
+
+Mid Level:
+4. OSCP - Offensive Security Certified Professional
+   Most respected penetration testing cert
+   Very hands-on, challenging exam
+
+5. CISSP (for managers/senior roles)
+   Requires 5 years experience
+
+6. AWS/Azure Security Specialty
+
+LEGAL & ETHICAL FRAMEWORK IN SRI LANKA
+----------------------------------------
+Important laws:
+- Computer Crimes Act No. 24 of 2007
+- Electronic Transactions Act
+- Payment & Settlement Systems Act
+- Data Protection Act (new, 2022)
+
+Always:
+- Get written permission before testing
+- Never access systems without authorization
+- Report found vulnerabilities responsibly
+- Follow bug bounty program rules
+
+COMPANIES HIRING IN SRI LANKA
+--------------------------------
+Financial Sector:
+- Commercial Bank of Ceylon
+- Bank of Ceylon
+- Sampath Bank
+- Nations Trust Bank
+- Sri Lankan Insurance Corporation
+
+Telecom:
+- Dialog Axiata
+- Sri Lanka Telecom (SLT)
+- Mobitel
+
+IT Companies:
+- Virtusa
+- Fortude (formerly Fortude)
+- HelpSystems
+- CodeGen International
+
+Government:
+- Sri Lanka CERT|CC (Computer Emergency Readiness Team)
+- Sri Lanka Police Cybercrime Division
+- Central Bank IT Department
+
+SALARY AND GROWTH
+------------------
+Starting: LKR 70,000-100,000
+3 years: LKR 150,000-300,000
+5 years: LKR 300,000-600,000
+Remote (US companies): USD 2,000-10,000/month
+
+BUG BOUNTY PROGRAMS
+---------------------
+Earn money by finding vulnerabilities:
+- HackerOne (hackerone.com)
+- Bugcrowd (bugcrowd.com)
+- Synack (invite-only, premium)
+- Google Bug Hunters program
+- Facebook Bug Bounty
+- Sri Lankan companies increasingly offering bug bounties
+
+Average payouts: USD 100-50,000 depending on severity
+Sri Lankan hackers can earn USD 1,000-10,000/month from bug bounties

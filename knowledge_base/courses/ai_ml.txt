@@ -1,0 +1,146 @@
+ARTIFICIAL INTELLIGENCE & MACHINE LEARNING COURSES IN SRI LANKA
+================================================================
+
+OVERVIEW
+---------
+AI and ML education in Sri Lanka is rapidly expanding with new programs being
+launched at both government and private universities. Additionally, online learning
+platforms provide world-class AI education accessible from Sri Lanka.
+
+UNDERGRADUATE AI/ML PROGRAMS
+------------------------------
+University of Moratuwa:
+- BSc in Data Science and Engineering (AI focus)
+- AI modules in CS&E and IT degrees
+- Strong research output in ML/NLP
+
+University of Colombo:
+- MSc in AI (postgraduate)
+- AI modules in CS Special Degree
+
+SLIIT:
+- BSc (Hons) Data Science (AI concentration available)
+- Masters in AI being developed
+
+NSBM:
+- BSc (Hons) Data Science & Analytics (Plymouth)
+- AI concentration modules
+
+Informatics Institute of Technology (IIT):
+- BSc (Hons) Artificial Intelligence (University of Westminster, UK)
+- Newly launched program
+- Fees: LKR 2.5 million total
+
+ONLINE PROGRAMS (Access from Sri Lanka)
+-----------------------------------------
+Free/Affordable:
+1. Andrew Ng's Machine Learning Specialization (Coursera)
+   - 3 courses, 3 months at 10 hours/week
+   - Audit for free
+   
+2. Deep Learning Specialization (Coursera)
+   - 5 courses, most comprehensive
+   - Audit for free
+
+3. Fast.ai Practical Deep Learning
+   - Free, top-down approach
+   - fast.ai
+
+4. Google Machine Learning Crash Course
+   - Free, 15 hours
+   - developers.google.com/machine-learning/crash-course
+
+5. Hugging Face NLP Course
+   - Free, focused on transformers
+   - huggingface.co/learn
+
+Paid (Affordable):
+- Udemy AI/ML courses: USD 10-15 during sales
+- DataCamp Data Scientist path: USD 25/month
+
+TOOLS AND FRAMEWORKS
+---------------------
+Install these for AI/ML:
+pip install numpy pandas matplotlib seaborn scikit-learn
+pip install tensorflow keras
+pip install torch torchvision torchaudio
+pip install transformers datasets
+pip install langchain openai groq chromadb
+pip install jupyterlab
+
+GPU Access (for deep learning):
+- Google Colab (free T4 GPU, 15GB VRAM)
+- Kaggle Notebooks (free GPU 30 hours/week)
+- Vast.ai (cheap GPU rental)
+- Paperspace Gradient (free tier)
+
+EMERGING AI TOPICS IN SRI LANKA
+---------------------------------
+Large Language Models (LLMs):
+- ChatGPT application development
+- Prompt engineering
+- RAG (Retrieval-Augmented Generation)
+- LangChain framework
+- Local LLMs (Ollama, llama.cpp)
+
+Computer Vision:
+- Medical image analysis (healthcare AI, growing in LK)
+- Agricultural crop disease detection
+- Traffic monitoring systems (smart cities)
+- OCR for Sinhala and Tamil scripts
+
+Natural Language Processing (Sinhala/Tamil focus):
+- Sinhala language processing is underresearched, huge opportunity
+- Tamil NLP
+- Code-switching (Singlish, Tanglish)
+
+RESEARCH OPPORTUNITIES IN AI
+-------------------------------
+Local research groups:
+- University of Moratuwa NLP Research Group
+- University of Colombo ML Lab
+- SLIIT AI Research Center
+
+International collaboration:
+- Sri Lankan researchers at MIT, Stanford, CMU
+- IEEE Sri Lanka Section AI community
+- UN Environment Programme (AI for sustainability)
+
+AI FOR SPECIFIC DOMAINS IN SRI LANKA
+---------------------------------------
+Agriculture:
+- Tea quality prediction using ML
+- Crop disease detection via smartphone
+- Weather prediction for farmers
+- Supply chain optimization
+
+Healthcare:
+- Dengue outbreak prediction
+- Medical imaging analysis
+- Patient outcome prediction
+- Drug interaction checking
+
+Finance:
+- Fraud detection (banks)
+- Credit risk modeling
+- Algorithmic trading (emerging)
+- Insurance claim analysis
+
+Transport:
+- Traffic prediction
+- Public transport optimization
+- PickMe/Uber surge pricing
+
+CAREER IMPACT OF AI SKILLS
+----------------------------
+Adding AI/ML to existing skills:
+- Software Developer → AI Engineer: +50-100% salary
+- Data Analyst → Data Scientist: +80-150% salary
+- Business Analyst → AI Product Manager: +100% salary
+- Fresh Graduate with AI skills: Start at LKR 100,000+
+
+Remote AI roles for Sri Lankans:
+- AI Engineer (remote, US companies): USD 4,000-12,000/month
+- ML Research Engineer: USD 5,000-15,000/month
+- Prompt Engineer (new role): USD 2,000-8,000/month
+- AI Trainer/RLHF Specialist: USD 20-50/hour

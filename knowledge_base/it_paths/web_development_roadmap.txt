@@ -1,0 +1,267 @@
+WEB DEVELOPMENT COMPLETE ROADMAP FOR SRI LANKAN STUDENTS
+=========================================================
+
+OVERVIEW
+---------
+Web development remains the most accessible entry point into the IT industry.
+With strong web development skills, Sri Lankan developers can work locally or
+remotely for international companies earning 3-10x local salaries.
+
+WEB DEVELOPMENT TRACKS
+-----------------------
+1. Frontend Developer
+   Focus: User interface, visual design, user experience
+   Tools: HTML, CSS, JavaScript, React/Vue/Angular
+
+2. Backend Developer
+   Focus: Server, database, APIs, business logic
+   Tools: Python/Node.js/Java, PostgreSQL, REST/GraphQL
+
+3. Full-Stack Developer (Most in demand)
+   Focus: Both frontend and backend
+   Salary premium: 20-30% over specialists
+
+4. DevOps/Cloud Engineer
+   Focus: Infrastructure, deployment, scaling
+   Tools: Docker, Kubernetes, AWS/GCP/Azure
+
+COMPLETE LEARNING PATH
+-----------------------
+
+STAGE 1: FOUNDATIONS (Weeks 1-8)
+
+HTML Fundamentals:
+- Document structure (DOCTYPE, html, head, body)
+- Semantic HTML5 elements (header, nav, main, footer, article, section)
+- Forms and input elements
+- Tables and lists
+- Media elements (img, video, audio)
+- Accessibility basics (alt text, ARIA)
+
+Practice: Build a personal portfolio webpage
+
+CSS Fundamentals:
+- Selectors and specificity
+- Box model (margin, padding, border)
+- Flexbox layout (most important)
+- CSS Grid layout
+- Responsive design (media queries)
+- CSS Variables
+- Animations and transitions
+- CSS preprocessors (SASS basics)
+
+Practice: Clone a popular website's homepage (e.g., Airbnb, Spotify)
+
+STAGE 2: JAVASCRIPT MASTERY (Weeks 9-16)
+
+Core JavaScript:
+- Variables (var, let, const)
+- Data types and type coercion
+- Functions (declaration, expression, arrow functions)
+- Arrays and array methods (map, filter, reduce)
+- Objects and destructuring
+- DOM manipulation
+- Events and event listeners
+- Asynchronous JS (callbacks, promises, async/await)
+- Fetch API and AJAX
+- ES6+ features
+
+Advanced JavaScript:
+- Closures
+- Prototypes and inheritance
+- Error handling (try/catch)
+- Modules (import/export)
+- Local storage and session storage
+
+Practice Projects:
+1. Todo List application
+2. Weather app using OpenWeatherMap API (free)
+3. Quiz application
+4. Calculator
+5. Shopping cart with local storage
+
+STAGE 3: REACT.JS (Weeks 17-24)
+
+React Fundamentals:
+- Create React App / Vite setup
+- JSX syntax
+- Components (functional components)
+- Props and state
+- useState and useEffect hooks
+- Event handling in React
+- Conditional rendering
+- Lists and keys
+- Forms in React
+
+Advanced React:
+- useContext (global state)
+- useReducer (complex state)
+- Custom hooks
+- React Router v6 (navigation)
+- React Query (data fetching)
+- Redux Toolkit (large apps)
+
+UI Libraries:
+- Tailwind CSS (highly recommended)
+- Material UI
+- Chakra UI
+- Shadcn/ui
+
+Practice Projects:
+1. Notes application
+2. E-commerce product listing
+3. Movie database app (using TMDB API)
+4. Social media feed clone
+
+STAGE 4: BACKEND DEVELOPMENT (Weeks 25-36)
+
+Node.js & Express (Recommended for beginners):
+- Node.js basics (modules, npm)
+- Express.js setup
+- RESTful API design
+- Middleware
+- Authentication (JWT tokens)
+- File uploads
+- Environment variables
+- Error handling
+
+Alternative: Python with FastAPI (also excellent choice)
+pip install fastapi uvicorn python-jose passlib
+
+Database:
+PostgreSQL:
+- Relational database concepts
+- SQL queries (SELECT, INSERT, UPDATE, DELETE)
+- Joins (INNER, LEFT, RIGHT)
+- Indexes
+- Transactions
+- Using with Node.js (pg or Prisma ORM)
+
+MongoDB:
+- NoSQL concepts
+- Collections and documents
+- CRUD operations
+- Mongoose ORM for Node.js
+
+Authentication:
+- Sessions vs JWT
+- bcrypt for password hashing
+- OAuth2 (Google login)
+- JWT implementation
+
+Practice: Build a complete REST API for a blog application
+
+STAGE 5: FULL-STACK INTEGRATION (Weeks 37-44)
+
+Connect frontend to backend:
+- CORS configuration
+- API integration in React
+- Authentication flow (login, logout, protected routes)
+- State management with API data
+- Loading states and error handling
+- File upload with preview
+
+Deploy your full stack app:
+- Frontend: Vercel (free) or Netlify (free)
+- Backend: Railway (free tier) or Render (free tier)
+- Database: Supabase (free PostgreSQL) or Railway
+
+STAGE 6: PROFESSIONAL SKILLS (Weeks 45-52)
+
+Version Control (Git):
+- Git init, add, commit, push
+- Branching strategy (feature branches)
+- Pull requests and code review
+- Resolving merge conflicts
+- GitHub/GitLab proficiency
+
+Testing:
+- Unit testing (Jest for JavaScript)
+- Integration testing
+- End-to-end testing (Cypress)
+- Test-driven development (TDD) basics
+
+Performance:
+- Lighthouse performance auditing
+- Image optimization
+- Lazy loading
+- Code splitting
+- Caching strategies
+
+Security:
+- HTTPS and SSL
+- OWASP Top 10 vulnerabilities
+- Input validation and sanitization
+- SQL injection prevention
+- XSS prevention
+
+TOOLS YOU NEED
+---------------
+Development:
+- VS Code (free) - code.visualstudio.com
+- Node.js (free) - nodejs.org
+- Git (free) - git-scm.com
+- Postman (free) - postman.com (API testing)
+- TablePlus or DBeaver (free) - database GUI
+- Chrome DevTools (built-in)
+
+Design:
+- Figma (free tier) - figma.com
+- Chrome extension: ColorZilla, WhatFont
+- UI inspiration: dribbble.com, behance.net
+
+Online Coding:
+- CodeSandbox (free) - online React environment
+- StackBlitz (free) - online full-stack environment
+- Replit (free) - general purpose
+
+JOB SEARCH STRATEGY FOR SRI LANKA
+------------------------------------
+Portfolio Requirements:
+- Minimum 3-5 projects (hosted and working)
+- Clean GitHub profile with daily commits
+- Professional LinkedIn profile
+- Personal website/portfolio
+
+Local Job Boards:
+- TopJobs.lk (most popular)
+- Xing.com
+- LinkedIn (most effective)
+- Indeed.lk
+- IT companies' own career pages
+
+Application Strategy:
+- Apply to 10-15 positions per week
+- Customize cover letter for each
+- Follow up after 1 week
+- Network at tech meetups
+
+Colombo Tech Community:
+- Colombo.js (JavaScript meetup)
+- Sri Lanka Python User Group
+- AWS User Group Sri Lanka
+- Google Developer Group Colombo
+- Facebook: Sri Lanka Web Developers group
+
+SALARY EXPECTATIONS
+--------------------
+Entry Level (0-1 year): LKR 55,000-90,000/month
+Junior Dev (1-2 years): LKR 90,000-150,000/month
+Mid-Level (2-4 years): LKR 150,000-300,000/month
+Senior (4+ years): LKR 300,000-600,000/month
+Remote (mid-level): USD 1,500-5,000/month
+
+FREELANCING IN SRI LANKA
+--------------------------
+Platforms:
+- Upwork: Best for long-term contracts
+- Fiverr: Good for beginners and small projects
+- Freelancer.com: Competitive, good volume
+- Toptal: Premium, requires skill assessment
+
+Getting Started:
+1. Complete your Upwork/Fiverr profile fully
+2. Start with below-market rates to get reviews
+3. Build to 5-star rating with 10+ reviews
+4. Gradually increase rates
+5. Specialize in a niche (e-commerce, SaaS, etc.)

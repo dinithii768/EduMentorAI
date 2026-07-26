@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+*.so
+.Python
+env/
+venv/
+venv311/
+.vnv/
+ENV/
+.env
+*.egg-info/
+dist/
+build/
+
+# Streamlit secrets - NEVER COMMIT
+.streamlit/secrets.toml
+
+# Vector store data
+chroma_db/
+*.db
+*.sqlite
+
+# Environment
+.env
+.env.local
+.env.production
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Test outputs
+test_results/
+
+# Large files
+*.pkl
+*.pickle
+knowledge_base/*.pdf
+*.dll
+*.so
+*.dylib
+
+
+# Torch cache
+*.pt
+*.pth
+*.bin
+*.safetensors

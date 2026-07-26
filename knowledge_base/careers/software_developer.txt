@@ -1,0 +1,191 @@
+SOFTWARE DEVELOPER CAREER PATH IN SRI LANKA
+============================================
+
+OVERVIEW
+---------
+Software development is the most sought-after IT career in Sri Lanka with consistently
+high demand, excellent salaries, and strong remote work opportunities. Sri Lanka has
+a thriving IT export industry generating over USD 1 billion annually.
+
+CAREER LEVELS AND SALARIES
+----------------------------
+Junior Software Engineer (0-2 years):
+- Local companies: LKR 60,000-100,000/month
+- International companies (remote): USD 800-1,500/month
+- Skills needed: 1-2 programming languages, basic frameworks
+
+Mid-Level Software Engineer (2-5 years):
+- Local companies: LKR 100,000-250,000/month
+- International companies (remote): USD 1,500-4,000/month
+- Skills needed: Architecture, multiple tech stacks, leadership
+
+Senior Software Engineer (5-10 years):
+- Local companies: LKR 250,000-500,000/month
+- International companies (remote): USD 4,000-8,000/month
+- Skills needed: System design, mentoring, strategic thinking
+
+Lead/Principal Engineer (10+ years):
+- Local companies: LKR 400,000-800,000/month
+- International companies: USD 8,000-15,000/month
+- Skills needed: Architecture decisions, team leadership
+
+Engineering Manager/CTO:
+- LKR 800,000-2,000,000+/month
+- International: USD 15,000-30,000+/month
+
+REQUIRED TECHNICAL SKILLS
+---------------------------
+Frontend Development:
+- HTML5, CSS3, JavaScript (Essential)
+- React.js or Vue.js or Angular (Pick one, master it)
+- TypeScript
+- Responsive Design
+- REST API integration
+
+Backend Development:
+- Python (Django/FastAPI/Flask) OR Java (Spring Boot) OR Node.js
+- Database: PostgreSQL, MySQL, MongoDB
+- RESTful API design
+- Authentication & Authorization (JWT, OAuth)
+- Caching (Redis)
+
+DevOps & Cloud:
+- Git & GitHub (Essential from Day 1)
+- Docker & Kubernetes
+- CI/CD (GitHub Actions, Jenkins)
+- AWS/Azure/GCP (At least one cloud platform)
+- Linux command line
+
+System Design:
+- Microservices architecture
+- Scalability patterns
+- Security best practices
+- Performance optimization
+
+LEARNING ROADMAP FOR BEGINNERS
+--------------------------------
+Month 1-3: Foundations
+- Learn Python or JavaScript
+- HTML & CSS basics
+- Git fundamentals
+- Build 2-3 small projects
+
+Month 4-6: Intermediate
+- Choose backend (Python/Node.js) or frontend (React)
+- Learn databases (PostgreSQL/MySQL)
+- Build a full-stack web application
+- Deploy to free hosting (Vercel, Railway, Render)
+
+Month 7-12: Job-Ready
+- Build 3-5 portfolio projects
+- Learn Docker basics
+- Contribute to open source
+- Create LinkedIn and GitHub profiles
+- Start applying for junior positions
+
+Month 13-24: First Job Growth
+- Learn from senior engineers
+- Master your team's tech stack
+- Take on more responsibility
+- Start system design learning
+- Aim for performance reviews
+
+TOP IT COMPANIES IN SRI LANKA
+--------------------------------
+Tier 1 (Premium salaries, excellent benefits):
+- WSO2: World-class open source middleware company
+- IFS: Enterprise software, Swedish company, Colombo office
+- 99x Technology: Product engineering, Norway-owned
+- Virtusa: Global IT services
+- Dialog Axiata: Telecom + IT
+
+Tier 2 (Good salaries, growing companies):
+- Calcey Technologies
+- Sysco LABS Sri Lanka
+- CodeGen International
+- hSenid Software
+- Pearson Lanka
+- Eyepax IT Consulting
+- Zone24x7
+- Acentura (Accenture's Sri Lanka center)
+
+Tier 3 (Entry-level friendly):
+- Numerous small software houses
+- Digital agencies
+- Startups
+
+REMOTE WORK OPPORTUNITIES
+---------------------------
+Sri Lankan developers increasingly work remotely for international companies:
+
+Platforms to find remote work:
+- LinkedIn (most effective)
+- AngelList/Wellfound (startups)
+- Toptal (premium, requires test)
+- Upwork (freelancing)
+- Fiverr (gig work)
+- We Work Remotely
+- Remote.co
+- Turing.com (AI-matched)
+
+Countries that hire Sri Lankan developers remotely:
+- United States (highest pay)
+- United Kingdom
+- Australia
+- Canada
+- Singapore
+- Germany
+- Netherlands
+
+CERTIFICATIONS THAT BOOST SALARY
+-----------------------------------
+Cloud:
+- AWS Certified Solutions Architect (Most valued)
+- Google Cloud Professional
+- Microsoft Azure Fundamentals
+
+Development:
+- Oracle Java Certification
+- MongoDB Certified Developer
+- Kubernetes (CKA)
+
+Project Management:
+- Scrum Master (CSM, PSM)
+- PMP (for senior roles)
+
+Security:
+- CompTIA Security+
+- CEH (Certified Ethical Hacker)
+
+INTERVIEW PREPARATION
+----------------------
+Technical:
+- LeetCode (Do Easy/Medium problems daily)
+- System design (Read "System Design Interview" by Alex Xu)
+- Data Structures & Algorithms review
+
+Behavioral:
+- STAR method for answers
+- Research company before interview
+- Prepare 5-7 project stories
+
+Sri Lanka Specific:
+- Most companies do 2-3 rounds
+- Round 1: Online coding test or take-home
+- Round 2: Technical interview
+- Round 3: HR/culture fit
+
+PORTFOLIO BUILDING TIPS
+------------------------
+Must-have portfolio projects:
+1. Full-stack web application (shows both skills)
+2. REST API project (backend focus)
+3. Data visualization project
+4. Mobile app (bonus)
+5. Contribution to open source
+
+Host everything on GitHub with:
+- Clear README files
+- Live demo links
+- Clean code
+- Proper documentation

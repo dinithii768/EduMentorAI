@@ -1,0 +1,86 @@
+UNIVERSITY OF PERADENIYA - COMPLETE GUIDE
+==========================================
+
+OVERVIEW
+---------
+University of Peradeniya, established in 1942, is Sri Lanka's largest university by
+campus area, situated in Kandy. Famous for its scenic campus along the Mahaweli River.
+Known for excellence in Engineering, Agriculture, Medicine, and Science.
+
+FACULTIES
+----------
+1. Faculty of Engineering - Premier engineering faculty
+2. Faculty of Science
+3. Faculty of Medicine
+4. Faculty of Arts
+5. Faculty of Agriculture
+6. Faculty of Dental Sciences
+7. Faculty of Allied Health Sciences
+8. Faculty of Management (Postgraduate)
+
+FACULTY OF ENGINEERING - DETAILED
+------------------------------------
+Department of Computer Engineering:
+- One of the top CS/Engineering programs in Sri Lanka
+- Z-score requirement: 1.7-2.0
+
+Degree: Bachelor of Science of Engineering (BSc Eng) in Computer Engineering
+Duration: 4 years
+
+Curriculum:
+- Strong mathematics foundation
+- Digital circuits and microprocessors
+- Software engineering
+- Embedded systems
+- Computer architecture
+- Networking and security
+- Machine learning
+- VLSI design
+- Research project (final year)
+
+Special: Peradeniya graduates are highly regarded in the industry,
+particularly for hardware/systems roles and research.
+
+RESEARCH CENTERS
+-----------------
+- Center for Intelligent Systems (CIS)
+- Sri Lanka Institute of Nanotechnology (SLINTEC partner)
+- Bio-Systems Engineering Research Laboratory
+- Environmental Technology Research Center
+
+ADMISSION REQUIREMENTS
+-----------------------
+Computer Engineering:
+- Combined Mathematics: A pass
+- Physics: B+ pass
+- Chemistry/ICT: C pass
+- Z-score: 1.7-2.0 (very competitive)
+
+KANDY LOCATION ADVANTAGES
+--------------------------
+- Peaceful study environment
+- Lower cost of living than Colombo
+- Beautiful campus (visited by tourists)
+- Strong student community
+- Hostels available for most students
+
+Monthly living costs in Kandy:
+- Hostel: LKR 2,000-4,000/month
+- Food: LKR 12,000-18,000/month
+- Transport: LKR 3,000-5,000/month
+- Total: LKR 17,000-27,000/month (cheaper than Colombo)
+
+CONTACT
+--------
+Address: Galaha Road, Kandy 20400
+Phone: +94 81 2392001
+Email: info@pdn.ac.lk
+Website: www.pdn.ac.lk
+
+NOTABLE ALUMNI (Computing)
+----------------------------
+Many Peradeniya engineering graduates work at:
+- Google, Microsoft, Amazon (Silicon Valley)
+- Local: WSO2, IFS, Virtusa
+- Researchers at international universities
+- Entrepreneurs building Sri Lankan tech companies

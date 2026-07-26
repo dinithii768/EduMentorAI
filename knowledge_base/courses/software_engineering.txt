@@ -1,0 +1,132 @@
+SOFTWARE ENGINEERING EDUCATION IN SRI LANKA
+============================================
+
+OVERVIEW
+---------
+Software Engineering is one of the most popular and career-oriented degrees in Sri Lanka.
+It differs from Computer Science by focusing more on practical software development,
+project management, testing, and the software development lifecycle.
+
+UNIVERSITIES OFFERING SOFTWARE ENGINEERING
+-------------------------------------------
+University of Kelaniya:
+- BSc (Hons) in Software Engineering
+- Government university, free education
+- Z-score requirement: 1.3-1.6
+
+University of Moratuwa:
+- BSc (Hons) in Computer Science & Engineering
+- Closest to software engineering in government universities
+- Most competitive: Z-score 1.8-2.2
+
+SLIIT:
+- BSc (Hons) Software Engineering
+- Private, UGC accredited
+- Fees: ~LKR 1.5 million total
+
+NSBM:
+- BSc (Hons) Software Engineering (Plymouth University, UK)
+- Dual degree
+- Fees: ~LKR 1.7 million total
+
+IIT (Informatics Institute of Technology):
+- BSc (Hons) Software Engineering (University of Westminster, UK)
+- London degree while studying in Sri Lanka
+- Fees: ~LKR 2.2 million total
+
+CORE CURRICULUM
+----------------
+Programming:
+- Java (OOP, Spring Boot)
+- Python (scripting, ML integration)
+- JavaScript (full-stack)
+- C++ (systems programming)
+
+Software Engineering Principles:
+- Requirements Engineering
+- Software Design Patterns (GoF patterns)
+- Agile Methodologies (Scrum, Kanban, XP)
+- Software Testing (unit, integration, system)
+- DevOps and CI/CD
+
+Software Architecture:
+- Microservices Architecture
+- Event-driven Architecture
+- Domain-Driven Design (DDD)
+- Cloud-native Development
+- API Design (REST, GraphQL, gRPC)
+
+Project Management:
+- Software project planning
+- Risk management
+- Quality assurance
+- Team management
+- PMBOK basics
+
+Database Engineering:
+- Relational database design
+- NoSQL databases
+- Database optimization
+- Data modeling (ERD)
+
+CAREER OPPORTUNITIES
+---------------------
+Software Engineer → Senior SE → Lead SE → Software Architect → CTO
+
+Starting salaries: LKR 65,000-120,000
+With 5 years experience: LKR 250,000-500,000
+
+AGILE METHODOLOGY (Used in 90% of Sri Lankan IT companies)
+-----------------------------------------------------------
+Scrum Framework:
+- Sprints (2-week development cycles)
+- Daily standup meetings
+- Sprint planning and retrospectives
+- Product backlog management
+- Scrum Master and Product Owner roles
+
+Tools used in industry:
+- Jira (project tracking)
+- Confluence (documentation)
+- Slack/Teams (communication)
+- GitHub/GitLab (version control)
+- Jenkins/GitHub Actions (CI/CD)
+- SonarQube (code quality)
+
+SPECIALIZATIONS
+----------------
+1. Backend Engineering
+   - Java Spring Boot ecosystem
+   - Python Django/FastAPI
+   - Node.js microservices
+   - Database optimization
+
+2. Frontend Engineering
+   - React.js ecosystem
+   - Next.js (React framework)
+   - Vue.js or Angular
+   - TypeScript
+
+3. Mobile Engineering
+   - Flutter (cross-platform, trending in SL)
+   - React Native (cross-platform)
+   - Swift (iOS) or Kotlin (Android) for native
+
+4. Cloud/DevOps Engineering
+   - AWS, GCP, Azure
+   - Kubernetes, Docker
+   - Terraform (infrastructure as code)
+   - Site Reliability Engineering
+
+PORTFOLIO REQUIREMENTS
+-----------------------
+For entry-level jobs in Sri Lanka, you need:
+1. GitHub profile with 5+ projects
+2. At least 1 deployed web application
+3. Clean, documented code
+4. README files for all projects
+5. Contribution to open source (bonus)
+
+Good open source to contribute:
+- WSO2 products (Sri Lankan company, open source)
+- Any popular GitHub repository in your stack

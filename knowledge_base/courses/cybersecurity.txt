@@ -1,0 +1,102 @@
+CYBERSECURITY EDUCATION IN SRI LANKA
+=====================================
+
+DEGREE PROGRAMS
+----------------
+SLIIT:
+- BSc (Hons) Cyber Security (4 years)
+- Accredited by UGC Sri Lanka
+- Comprehensive curriculum covering ethical hacking, network security
+
+NSBM:
+- BSc (Hons) Cyber Security & Digital Forensics
+- Plymouth University partnership
+- Dual degree award
+
+University of Moratuwa:
+- Modules in Information Security within CS/IT degrees
+- MSc in Information Security (postgraduate)
+
+Informatics Institute of Technology (IIT):
+- BSc (Hons) Cyber Security (University of Westminster, UK)
+- BEng (Hons) Software Engineering with Security Track
+
+CURRICULUM OVERVIEW
+--------------------
+Year 1:
+- Networking Fundamentals
+- Operating Systems
+- Introduction to Programming (Python)
+- Database Fundamentals
+- Mathematics for Computing
+- Introduction to Cybersecurity
+
+Year 2:
+- Network Security
+- Cryptography and Security Protocols
+- Web Security
+- Digital Forensics
+- Ethical Hacking Fundamentals
+- Security Risk Management
+
+Year 3:
+- Advanced Penetration Testing
+- Malware Analysis
+- Cloud Security
+- Mobile Security
+- Industrial Training (Cybersecurity firms)
+- Security Compliance and Law
+
+Year 4:
+- Advanced Topics (AI in Security, IoT Security)
+- Research Project
+- Incident Response Management
+- Threat Intelligence
+- Cyber Defense Strategies
+
+PRACTICAL LABS
+---------------
+Essential lab setup for cybersecurity students:
+- Kali Linux VM (free download: kali.org)
+- VirtualBox or VMware (free)
+- Vulnerable VMs: Metasploitable, DVWA, VulnHub machines
+
+Online Practice:
+- TryHackMe (most beginner friendly)
+- HackTheBox (intermediate/advanced)
+- PentesterLab (web application security)
+- PortSwigger Web Security Academy (100% free, excellent)
+
+CTF (Capture the Flag) Competitions:
+- picoCTF (beginners, US-based, open to all)
+- CyberSEA Games (regional competition, Sri Lanka participates)
+- SANS Holiday Hack (December, free)
+- National Cybersecurity Competition (Sri Lanka annual)
+
+INDUSTRY CERTIFICATIONS
+------------------------
+Entry Level:
+- CompTIA Security+ (most popular)
+- CompTIA Network+ (foundation)
+- eJPT (eLearnSecurity Junior Penetration Tester - cheaper)
+
+Mid Level:
+- CEH (Certified Ethical Hacker)
+- OSCP (Offensive Security Certified Professional)
+- CompTIA CySA+ (Blue team)
+
+Advanced:
+- CISSP (management level)
+- CISM (management)
+- OSEP (advanced exploitation)
+
+CONTACT FOR CYBERSECURITY EDUCATION
+-------------------------------------
+Sri Lanka CERT|CC:
+Website: www.cert.gov.lk
+Email: info@cert.gov.lk
+They organize annual National Cybersecurity Workshop
+
+ICTA Sri Lanka:
+Website: www.icta.lk
+Government IT agency, runs cybersecurity awareness programs
